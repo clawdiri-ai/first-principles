@@ -1,0 +1,13 @@
+{
+  "name": "first-principles-skill",
+  "version": "1.0.0",
+  "description": "First Principles Analysis — AI agent skill for structured thinking",
+  "keywords": ["ai", "agent", "skill", "first-principles", "analysis", "thinking", "claude", "openclaw", "llm"],
+  "author": "Omer Diri",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/clawdiri-ai/first-principles.git"
+  },
+  "files": ["first-principles/SKILL.md", "README.md", "LICENSE"]
+}
